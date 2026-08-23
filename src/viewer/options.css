@@ -1,0 +1,77 @@
+/* Markdown Lux — options page */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: #101116;
+  color: #e6e6ec;
+  display: flex;
+  justify-content: center;
+  padding: 48px 20px;
+}
+.card {
+  width: 520px;
+  background: #1a1b23;
+  border: 1px solid #2c2d3a;
+  border-radius: 16px;
+  padding: 28px 30px;
+}
+h1 { margin: 0; font-size: 20px; letter-spacing: -.01em; }
+header p { margin: 4px 0 22px; color: #9a9aae; font-size: 13px; }
+h2 { font-size: 14px; margin: 0 0 6px; }
+.field {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 11px 0;
+  border-bottom: 1px solid #26273a;
+  font-size: 14px;
+}
+.field.row label { flex: 1; }
+select {
+  background: #23242f;
+  color: inherit;
+  border: 1px solid #34354a;
+  border-radius: 8px;
+  padding: 6px 10px;
+  font-size: 13px;
+}
+input[type="range"] { accent-color: #bd93f9; width: 170px; }
+input[type="checkbox"] { accent-color: #bd93f9; width: 17px; height: 17px; }
+output { font-size: 12px; color: #9a9aae; }
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  margin-top: 18px;
+}
+.hint { font-size: 11.5px; color: #77778c; }
+button {
+  background: #bd93f9;
+  color: #191724;
+  border: 0;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 12.5px;
+  padding: 7px 14px;
+  cursor: pointer;
+}
+.help {
+  margin-top: 24px;
+  padding: 14px 16px;
+  background: #20212e;
+  border: 1px dashed #34354a;
+  border-radius: 12px;
+  font-size: 12.5px;
+  color: #b9b9cb;
+}
+.help p { margin: 0; line-height: 1.6; }
+code {
+  font-family: ui-monospace, Menlo, monospace;
+  font-size: .9em;
+  background: #2a2b3a;
+  padding: 1px 5px;
+  border-radius: 5px;
+}

@@ -1,0 +1,32 @@
+/* Markdown Lux — Nord */
+:host {
+  --bg: #2e3440;
+  --fg: #eceff4;
+  --muted: #9aa5b6;
+  --accent: #88c0d0;
+  --accent-fg: #2e3440;
+  --border: #3b4252;
+  --card: #353c4a;
+  --hover: #404858;
+  --header-bg: rgba(46, 52, 64, .85);
+  --pre-bg: #272c36;
+  --code-bg: #3b4252;
+  --inline-code: #8fbcbb;
+  --highlight: #ebcb8b44;
+  --ok: #a3be8c;
+  --err: #bf616a;
+  --shadow: 0 1px 3px rgba(0, 0, 0, .35);
+  --modal-bg: #353c4a;
+
+  /* syntax palette (nord) */
+  --hl-text: #d8dee9;
+  --hl-comment: #616e88;
+  --hl-keyword: #81a1c1;
+  --hl-string: #a3be8c;
+  --hl-number: #b48ead;
+  --hl-title: #88c0d0;
+  --hl-type: #8fbcbb;
+  --hl-attr: #d8dee9;
+  --hl-tag: #81a1c1;
+  --hl-meta: #616e88;
+}

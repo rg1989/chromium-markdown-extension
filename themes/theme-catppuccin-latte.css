@@ -1,0 +1,32 @@
+/* Markdown Lux — Catppuccin Latte (light) */
+:host {
+  --bg: #eff1f5;
+  --fg: #4c4f69;
+  --muted: #7c7f93;
+  --accent: #1e66f5;
+  --accent-fg: #ffffff;
+  --border: #ccd0da;
+  --card: #e6e9ef;
+  --hover: #dce0e8;
+  --header-bg: rgba(239, 241, 245, .85);
+  --pre-bg: #e6e9ef;
+  --code-bg: #dce0e8;
+  --inline-code: #04a5e5;
+  --highlight: #df8e1d33;
+  --ok: #40a02b;
+  --err: #d20f39;
+  --shadow: 0 1px 3px rgba(76, 79, 105, .08);
+  --modal-bg: #eff1f5;
+
+  /* syntax palette (catppuccin latte) */
+  --hl-text: #4c4f69;
+  --hl-comment: #9ca0b0;
+  --hl-keyword: #8839ef;
+  --hl-string: #40a02b;
+  --hl-number: #fe640b;
+  --hl-title: #1e66f5;
+  --hl-type: #04a5e5;
+  --hl-attr: #179299;
+  --hl-tag: #d20f39;
+  --hl-meta: #7c7f93;
+}

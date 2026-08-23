@@ -1,0 +1,32 @@
+/* Markdown Lux — Solarized Light */
+:host {
+  --bg: #fdf6e3;
+  --fg: #073642;
+  --muted: #657b83;
+  --accent: #268bd2;
+  --accent-fg: #fdf6e3;
+  --border: #eee8d5;
+  --card: #f5efdc;
+  --hover: #eee8d5;
+  --header-bg: rgba(253, 246, 227, .85);
+  --pre-bg: #f5efdc;
+  --code-bg: #eee8d5;
+  --inline-code: #cb4b16;
+  --highlight: #fbda91;
+  --ok: #859900;
+  --err: #dc322f;
+  --shadow: 0 1px 3px rgba(7, 54, 66, .08);
+  --modal-bg: #fdf6e3;
+
+  /* syntax palette (solarized light) */
+  --hl-text: #586e75;
+  --hl-comment: #93a1a1;
+  --hl-keyword: #859900;
+  --hl-string: #2aa198;
+  --hl-number: #d33682;
+  --hl-title: #268bd2;
+  --hl-type: #b58900;
+  --hl-attr: #268bd2;
+  --hl-tag: #859900;
+  --hl-meta: #93a1a1;
+}

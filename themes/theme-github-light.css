@@ -1,0 +1,32 @@
+/* Markdown Lux — GitHub Light */
+:host {
+  --bg: #ffffff;
+  --fg: #1f2328;
+  --muted: #59636e;
+  --accent: #0969da;
+  --accent-fg: #ffffff;
+  --border: #d1d9e0;
+  --card: #f6f8fa;
+  --hover: #eef1f4;
+  --header-bg: rgba(255, 255, 255, .82);
+  --pre-bg: #f6f8fa;
+  --code-bg: #eff2f5;
+  --inline-code: #0550ae;
+  --highlight: #fff8c5;
+  --ok: #1a7f37;
+  --err: #cf222e;
+  --shadow: 0 1px 3px rgba(31, 35, 40, .06);
+  --modal-bg: #ffffff;
+
+  /* syntax palette (github light) */
+  --hl-text: #1f2328;
+  --hl-comment: #6a737d;
+  --hl-keyword: #cf222e;
+  --hl-string: #0a3069;
+  --hl-number: #0550ae;
+  --hl-title: #8250df;
+  --hl-type: #953800;
+  --hl-attr: #0550ae;
+  --hl-tag: #116329;
+  --hl-meta: #59636e;
+}

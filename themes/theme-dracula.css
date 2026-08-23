@@ -1,0 +1,32 @@
+/* Markdown Lux — Dracula */
+:host {
+  --bg: #282a36;
+  --fg: #f8f8f2;
+  --muted: #a3a7bd;
+  --accent: #bd93f9;
+  --accent-fg: #21222c;
+  --border: #44475a;
+  --card: #2f3141;
+  --hover: #3a3d51;
+  --header-bg: rgba(40, 42, 54, .85);
+  --pre-bg: #22232e;
+  --code-bg: #343746;
+  --inline-code: #50fa7b;
+  --highlight: #f1fa8c44;
+  --ok: #50fa7b;
+  --err: #ff5555;
+  --shadow: 0 1px 3px rgba(0, 0, 0, .35);
+  --modal-bg: #2f3141;
+
+  /* syntax palette (dracula) */
+  --hl-text: #f8f8f2;
+  --hl-comment: #6272a4;
+  --hl-keyword: #ff79c6;
+  --hl-string: #f1fa8c;
+  --hl-number: #bd93f9;
+  --hl-title: #50fa7b;
+  --hl-type: #8be9fd;
+  --hl-attr: #50fa7b;
+  --hl-tag: #ff79c6;
+  --hl-meta: #6272a4;
+}

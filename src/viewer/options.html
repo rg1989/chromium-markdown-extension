@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Markdown Lux — Settings</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <main class="card">
+    <header>
+      <h1>Markdown Lux</h1>
+      <p>Defaults for newly opened markdown documents. Per-document changes made in the viewer's settings modal are saved here too.</p>
+    </header>
+
+    <h2>Appearance</h2>
+    <div class="field row">
+      <label for="theme">Theme</label>
+      <select id="theme"></select>
+    </div>
+    <div class="field row">
+      <label for="fs">Font size</label>
+      <input type="range" id="fs" min="13" max="22" step="1"><output id="fs-out"></output>
+    </div>
+    <div class="field row">
+      <label for="w">Content width</label>
+      <input type="range" id="w" min="600" max="1200" step="20"><output id="w-out"></output>
+    </div>
+
+    <h2 style="margin-top:22px">Rendering</h2>
+    <div class="field row">
+      <label for="wrap">Wrap long code lines</label>
+      <input type="checkbox" id="wrap">
+    </div>
+    <div class="field row">
+      <label for="mermaid">Render Mermaid diagrams</label>
+      <input type="checkbox" id="mermaid">
+    </div>
+    <div class="field row">
+      <label for="math">Render math (KaTeX)</label>
+      <input type="checkbox" id="math">
+    </div>
+    <div class="field row">
+      <label for="breaks">Single newline = line break</label>
+      <input type="checkbox" id="breaks">
+    </div>
+
+    <footer>
+      <button id="reset" type="button">Reset defaults</button>
+      <span class="hint">Changes save automatically.</span>
+    </footer>
+
+    <aside class="help">
+      <p><strong>Viewer shortcuts</strong> — <code>r</code> toggle raw markdown · <code>c</code> copy source · <code>t</code> cycle theme · <code>Esc</code> close dialogs.</p>
+      <p style="margin-top:6px"><strong>Local files</strong> — open <code>chrome://extensions</code>, find Markdown Lux, enable <em>Allow access to file URLs</em> to render local <code>.md</code> files.</p>
+    </aside>
+  </main>
+  <script src="options.js"></script>
+</body>
+</html>

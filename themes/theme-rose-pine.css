@@ -1,0 +1,32 @@
+/* Markdown Lux — Rosé Pine */
+:host {
+  --bg: #191724;
+  --fg: #e0def4;
+  --muted: #908caa;
+  --accent: #c4a7e7;
+  --accent-fg: #191724;
+  --border: #26233a;
+  --card: #1f1d2e;
+  --hover: #26233a;
+  --header-bg: rgba(25, 23, 36, .85);
+  --pre-bg: #1f1d2e;
+  --code-bg: #26233a;
+  --inline-code: #9ccfd8;
+  --highlight: #f6c17733;
+  --ok: #9ccfd8;
+  --err: #eb6f92;
+  --shadow: 0 1px 3px rgba(0, 0, 0, .4);
+  --modal-bg: #1f1d2e;
+
+  /* syntax palette (rose pine) */
+  --hl-text: #e0def4;
+  --hl-comment: #6e6a86;
+  --hl-keyword: #31748f;
+  --hl-string: #f6c177;
+  --hl-number: #ebbcba;
+  --hl-title: #ebbcba;
+  --hl-type: #9ccfd8;
+  --hl-attr: #c4a7e7;
+  --hl-tag: #31748f;
+  --hl-meta: #6e6a86;
+}
