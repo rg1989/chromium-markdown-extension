@@ -36,6 +36,22 @@ Shadow DOM:
 | **XSS-safe** | all output passes through DOMPurify; scripts and event handlers in raw HTML are stripped |
 | **Print-friendly** | UI chrome hidden, clean output via browser print |
 
+## Free, open source, no strings attached
+
+Rendered is a tool, not a business. Built by a developer who wanted raw files in the
+browser to look good — and shared because you probably do too.
+
+- **Free** — no paywall, no premium tier, no "unlock all themes" upsell. Everything the
+  extension can do, it does for everyone.
+- **Open source** — this repository *is* the extension. What you read here is exactly
+  what runs in your browser; audit it, fork it, build the zip yourself with `./pack.sh`.
+- **No ads, no tracking, no accounts** — zero analytics, zero telemetry, nothing to sign
+  up for. The extension never phones home; it has no home to phone.
+- **No remote code** — every library is bundled in the package. Nothing is fetched from
+  a CDN, nothing changes behind your back between updates.
+- **Your files stay yours** — rendering, editing and the git panel all run locally in
+  your browser. No file content ever leaves your machine. See [PRIVACY.md](PRIVACY.md).
+
 ## Themes
 
 16 bundled themes — each styles the document *and* the code palette, and Mermaid
