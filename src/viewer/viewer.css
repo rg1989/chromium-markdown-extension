@@ -1050,13 +1050,14 @@ article.mdlux-hidden { display: none; }
 
 .mdlux-modal-footer { display: flex; align-items: center; justify-content: space-between; gap: 18px; margin-top: 18px; }
 .mdlux-modal-footer .mdlux-btn { flex-shrink: 0; white-space: nowrap; }
-/* Shortcut chips: one nowrap unit per shortcut so the list wraps into clean,
-   evenly-spaced rows instead of breaking mid-pair and squashing the button. */
+/* Shortcut chips: a 5-column grid so the second row's keys sit exactly under
+   the first row's, with consistent column spacing. */
 .mdlux-kbd-hint {
   flex: 1;
   min-width: 0;
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(5, auto);
+  justify-content: start;
   align-items: center;
   gap: 6px 14px;
   font-size: 11.5px;

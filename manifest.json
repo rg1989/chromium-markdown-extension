@@ -3,7 +3,7 @@
   "name": "Rendered — Beautiful File Viewer",
   "version": "1.2.0",
   "minimum_chrome_version": "132",
-  "description": "Opens markdown, code and config files as a beautifully styled viewer: themes, syntax highlighting, Mermaid diagrams, math, editing, per-filetype tab icons.",
+  "description": "Opens markdown, code and config files as a beautiful themed viewer: syntax highlighting, Mermaid diagrams, math and editing.",
   "permissions": ["storage", "scripting", "webNavigation", "downloads"],
   "host_permissions": ["http://*/*", "https://*/*", "file:///*"],
   "background": {

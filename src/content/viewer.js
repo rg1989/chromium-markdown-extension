@@ -340,7 +340,7 @@
   applyFileIcon();
 
   function logoSvg() {
-    return `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17V7l4 6 4-6v10"/><path d="M19 12v4"/><path d="M17 14h4l-2 3z" fill="currentColor" stroke-width="1"/></svg>`;
+    return `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 19V5h6.5a4.25 4.25 0 0 1 0 8.5H7"/><path d="m13 13.5 5 5.5"/></svg>`;
   }
 
   function branchSvg() {
