@@ -1,0 +1,31 @@
+/* Rendered — Ayu Light */
+:host {
+  --bg: #fafafa;
+  --fg: #5c6773;
+  --muted: #828c99;
+  --accent: #ff9940;
+  --accent-fg: #fafafa;
+  --border: #e7e8e9;
+  --card: #f3f4f5;
+  --hover: #ececed;
+  --header-bg: rgba(250, 250, 250, .85);
+  --pre-bg: #f3f4f5;
+  --code-bg: #ececed;
+  --inline-code: #55b4d4;
+  --highlight: #ffd68066;
+  --ok: #86b300;
+  --err: #f07178;
+  --shadow: 0 1px 3px rgba(0, 0, 0, .12);
+  --modal-bg: #ffffff;
+
+  --hl-text: #5c6773;
+  --hl-comment: #abb0b6;
+  --hl-keyword: #fa8d3e;
+  --hl-string: #86b300;
+  --hl-number: #a37acc;
+  --hl-title: #399ee6;
+  --hl-type: #55b4d4;
+  --hl-attr: #f2ae49;
+  --hl-tag: #55b4d4;
+  --hl-meta: #abb0b6;
+}

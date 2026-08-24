@@ -1,0 +1,31 @@
+/* Rendered — One Dark */
+:host {
+  --bg: #282c34;
+  --fg: #abb2bf;
+  --muted: #5c6370;
+  --accent: #61afef;
+  --accent-fg: #282c34;
+  --border: #3e4451;
+  --card: #21252b;
+  --hover: #2c313a;
+  --header-bg: rgba(40, 44, 52, .85);
+  --pre-bg: #21252b;
+  --code-bg: #2c313a;
+  --inline-code: #56b6c2;
+  --highlight: #e5c07b44;
+  --ok: #98c379;
+  --err: #e06c75;
+  --shadow: 0 1px 3px rgba(0, 0, 0, .5);
+  --modal-bg: #21252b;
+
+  --hl-text: #abb2bf;
+  --hl-comment: #5c6370;
+  --hl-keyword: #c678dd;
+  --hl-string: #98c379;
+  --hl-number: #d19a66;
+  --hl-title: #61afef;
+  --hl-type: #e5c07b;
+  --hl-attr: #d19a66;
+  --hl-tag: #e06c75;
+  --hl-meta: #5c6370;
+}

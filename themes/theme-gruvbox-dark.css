@@ -1,0 +1,31 @@
+/* Rendered — Gruvbox Dark */
+:host {
+  --bg: #282828;
+  --fg: #ebdbb2;
+  --muted: #928374;
+  --accent: #83a598;
+  --accent-fg: #282828;
+  --border: #3c3836;
+  --card: #32302f;
+  --hover: #3c3836;
+  --header-bg: rgba(40, 40, 40, .85);
+  --pre-bg: #32302f;
+  --code-bg: #3c3836;
+  --inline-code: #8ec07c;
+  --highlight: #fabd2f44;
+  --ok: #b8bb26;
+  --err: #fb4934;
+  --shadow: 0 1px 3px rgba(0, 0, 0, .5);
+  --modal-bg: #32302f;
+
+  --hl-text: #ebdbb2;
+  --hl-comment: #928374;
+  --hl-keyword: #fb4934;
+  --hl-string: #b8bb26;
+  --hl-number: #d3869b;
+  --hl-title: #fabd2f;
+  --hl-type: #fabd2f;
+  --hl-attr: #83a598;
+  --hl-tag: #8ec07c;
+  --hl-meta: #928374;
+}

@@ -1,0 +1,31 @@
+/* Rendered — Night Owl */
+:host {
+  --bg: #011627;
+  --fg: #d6deeb;
+  --muted: #637777;
+  --accent: #82aaff;
+  --accent-fg: #011627;
+  --border: #1d3b53;
+  --card: #0b2942;
+  --hover: #1d3b53;
+  --header-bg: rgba(1, 22, 39, .85);
+  --pre-bg: #0b2942;
+  --code-bg: #1d3b53;
+  --inline-code: #7fdbca;
+  --highlight: #ecc48d44;
+  --ok: #addb67;
+  --err: #ef5350;
+  --shadow: 0 1px 3px rgba(0, 0, 0, .5);
+  --modal-bg: #0b2942;
+
+  --hl-text: #d6deeb;
+  --hl-comment: #637777;
+  --hl-keyword: #c792ea;
+  --hl-string: #ecc48d;
+  --hl-number: #f78c6c;
+  --hl-title: #82aaff;
+  --hl-type: #ffcb8b;
+  --hl-attr: #addb67;
+  --hl-tag: #7fdbca;
+  --hl-meta: #637777;
+}

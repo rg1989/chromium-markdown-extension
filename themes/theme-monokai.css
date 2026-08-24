@@ -1,0 +1,31 @@
+/* Rendered — Monokai */
+:host {
+  --bg: #272822;
+  --fg: #f8f8f2;
+  --muted: #75715e;
+  --accent: #66d9ef;
+  --accent-fg: #272822;
+  --border: #3e3d32;
+  --card: #31322a;
+  --hover: #3e3d32;
+  --header-bg: rgba(39, 40, 34, .85);
+  --pre-bg: #31322a;
+  --code-bg: #3e3d32;
+  --inline-code: #a6e22e;
+  --highlight: #e6db7444;
+  --ok: #a6e22e;
+  --err: #f92672;
+  --shadow: 0 1px 3px rgba(0, 0, 0, .5);
+  --modal-bg: #31322a;
+
+  --hl-text: #f8f8f2;
+  --hl-comment: #75715e;
+  --hl-keyword: #f92672;
+  --hl-string: #e6db74;
+  --hl-number: #ae81ff;
+  --hl-title: #a6e22e;
+  --hl-type: #66d9ef;
+  --hl-attr: #fd971f;
+  --hl-tag: #f92672;
+  --hl-meta: #75715e;
+}

@@ -1,4 +1,4 @@
-// Unit tests for the Markdown Lux render pipeline.
+// Unit tests for the Rendered render pipeline.
 // Run: bun test/render.test.mjs   (or: node --experimental-vm-modules)
 // Loads the same vendor bundles the extension injects; DOMPurify is stubbed
 // (it requires a full DOM — its integration is covered by the E2E browser run).

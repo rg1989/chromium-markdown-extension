@@ -2,20 +2,37 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <title>Markdown Lux — Settings</title>
+  <title>Rendered — Settings</title>
   <link rel="stylesheet" href="options.css">
+  <link rel="stylesheet" href="controls.css">
 </head>
 <body>
   <main class="card">
     <header>
-      <h1>Markdown Lux</h1>
-      <p>Defaults for newly opened markdown documents. Per-document changes made in the viewer's settings modal are saved here too.</p>
+      <h1>Rendered</h1>
+      <p>Defaults for newly opened documents. Per-document changes made in the viewer's settings modal are saved here too.</p>
     </header>
 
     <h2>Appearance</h2>
     <div class="field row">
-      <label for="theme">Theme</label>
-      <select id="theme"></select>
+      <label>Theme</label>
+      <div id="theme-dd"></div>
+    </div>
+    <div class="field row" id="custom-colors" hidden>
+      <label>Custom colors</label>
+      <span class="mdlux-colors">
+        <label class="mdlux-colorwrap"><input type="color" data-ck="bg"><span>Background</span></label>
+        <label class="mdlux-colorwrap"><input type="color" data-ck="fg"><span>Text</span></label>
+        <label class="mdlux-colorwrap"><input type="color" data-ck="accent"><span>Accent</span></label>
+      </span>
+    </div>
+    <div class="field row">
+      <label>Font</label>
+      <div id="font-dd"></div>
+    </div>
+    <div class="field row">
+      <label>Icons</label>
+      <div id="icons-dd"></div>
     </div>
     <div class="field row">
       <label for="fs">Font size</label>
@@ -27,6 +44,10 @@
     </div>
 
     <h2 style="margin-top:22px">Rendering</h2>
+    <div class="field row">
+      <label for="linenos">Line numbers (code files)</label>
+      <input type="checkbox" id="linenos">
+    </div>
     <div class="field row">
       <label for="wrap">Wrap long code lines</label>
       <input type="checkbox" id="wrap">
@@ -44,16 +65,24 @@
       <input type="checkbox" id="breaks">
     </div>
 
+    <h2 style="margin-top:22px">Security</h2>
+    <div class="field row">
+      <label for="remote">Render online files (http/https)</label>
+      <input type="checkbox" id="remote">
+    </div>
+    <p class="hint" style="margin:2px 0 0">When off, the extension never activates on web pages — only on local files.</p>
+
     <footer>
       <button id="reset" type="button">Reset defaults</button>
       <span class="hint">Changes save automatically.</span>
     </footer>
 
     <aside class="help">
-      <p><strong>Viewer shortcuts</strong> — <code>r</code> toggle raw markdown · <code>c</code> copy source · <code>t</code> cycle theme · <code>Esc</code> close dialogs.</p>
-      <p style="margin-top:6px"><strong>Local files</strong> — open <code>chrome://extensions</code>, find Markdown Lux, enable <em>Allow access to file URLs</em> to render local <code>.md</code> files.</p>
+      <p><strong>Viewer shortcuts</strong> — <code>r</code> raw source · <code>e</code> edit · <code>c</code> copy source · <code>t</code> cycle theme · <code>Esc</code> close dialogs.</p>
+      <p style="margin-top:6px"><strong>Local files</strong> — open <code>chrome://extensions</code>, find Rendered, enable <em>Allow access to file URLs</em> to render local files.</p>
     </aside>
   </main>
+  <script src="../common/uiconfig.js"></script>
   <script src="options.js"></script>
 </body>
 </html>

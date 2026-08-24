@@ -1,0 +1,31 @@
+/* Rendered — Gruvbox Light */
+:host {
+  --bg: #fbf1c7;
+  --fg: #3c3836;
+  --muted: #7c6f64;
+  --accent: #b57614;
+  --accent-fg: #fbf1c7;
+  --border: #ebdbb2;
+  --card: #f2e5bc;
+  --hover: #ebdbb2;
+  --header-bg: rgba(251, 241, 199, .85);
+  --pre-bg: #f2e5bc;
+  --code-bg: #ebdbb2;
+  --inline-code: #427b58;
+  --highlight: #d7992144;
+  --ok: #79740e;
+  --err: #9d0006;
+  --shadow: 0 1px 3px rgba(0, 0, 0, .15);
+  --modal-bg: #f9f5d7;
+
+  --hl-text: #3c3836;
+  --hl-comment: #7c6f64;
+  --hl-keyword: #9d0006;
+  --hl-string: #79740e;
+  --hl-number: #8f3f71;
+  --hl-title: #b57614;
+  --hl-type: #b57614;
+  --hl-attr: #076678;
+  --hl-tag: #427b58;
+  --hl-meta: #7c6f64;
+}

@@ -1,4 +1,4 @@
-// Markdown Lux — render pipeline.
+// Rendered — render pipeline.
 // Pure(ish) markdown -> sanitized HTML. No DOM insertion, no UI. Exposed as
 // globalThis.MdRender so it can be unit-tested under Node/Bun without a browser.
 //
@@ -65,7 +65,7 @@
       const langLabel = language || 'text';
       return `<div class="mdlux-codeblock" data-lang="${escapeAttr(langLabel)}">` +
              `<div class="mdlux-codebar"><span class="mdlux-lang">${escapeHtml(langLabel)}</span>` +
-             `<button type="button" class="mdlux-copy" data-copy-target="code">Copy</button></div>` +
+             `<button type="button" class="mdlux-copy" data-copy-target="code" title="Copy code" aria-label="Copy code"></button></div>` +
              `<pre><code class="hljs">${inner}</code></pre></div>\n`;
     };
 

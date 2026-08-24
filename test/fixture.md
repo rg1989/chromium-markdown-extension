@@ -1,10 +1,10 @@
 ---
-title: Markdown Lux Fixture
+title: Rendered Fixture
 author: QA
 version: 1.0
 ---
 
-# Markdown Lux Fixture
+# Rendered Fixture
 
 Everything below exercises one rendering feature. If this page looks right, the pipeline works.
 

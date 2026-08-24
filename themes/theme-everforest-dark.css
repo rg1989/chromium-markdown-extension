@@ -1,0 +1,31 @@
+/* Rendered — Everforest Dark */
+:host {
+  --bg: #2d353b;
+  --fg: #d3c6aa;
+  --muted: #859289;
+  --accent: #a7c080;
+  --accent-fg: #2d353b;
+  --border: #414b50;
+  --card: #343f44;
+  --hover: #3d484d;
+  --header-bg: rgba(45, 53, 59, .85);
+  --pre-bg: #343f44;
+  --code-bg: #3d484d;
+  --inline-code: #83c092;
+  --highlight: #dbbc7f44;
+  --ok: #a7c080;
+  --err: #e67e80;
+  --shadow: 0 1px 3px rgba(0, 0, 0, .5);
+  --modal-bg: #343f44;
+
+  --hl-text: #d3c6aa;
+  --hl-comment: #859289;
+  --hl-keyword: #e67e80;
+  --hl-string: #a7c080;
+  --hl-number: #d699b6;
+  --hl-title: #dbbc7f;
+  --hl-type: #83c092;
+  --hl-attr: #7fbbb3;
+  --hl-tag: #e69875;
+  --hl-meta: #859289;
+}

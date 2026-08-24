@@ -1,12 +1,23 @@
 {
   "manifest_version": 3,
-  "name": "Markdown Lux — Beautiful Markdown Viewer",
-  "version": "1.0.0",
-  "description": "Opens .md, .markdown and .mdx files as beautifully styled HTML: themes, syntax highlighting, Mermaid diagrams, math, copy buttons.",
-  "permissions": ["storage", "scripting"],
+  "name": "Rendered — Beautiful File Viewer",
+  "version": "1.2.0",
+  "minimum_chrome_version": "132",
+  "description": "Opens markdown, code and config files as a beautifully styled viewer: themes, syntax highlighting, Mermaid diagrams, math, editing, per-filetype tab icons.",
+  "permissions": ["storage", "scripting", "webNavigation", "downloads"],
   "host_permissions": ["http://*/*", "https://*/*", "file:///*"],
   "background": {
     "service_worker": "src/background/sw.js"
+  },
+  "action": {
+    "default_popup": "src/popup/popup.html",
+    "default_title": "Rendered",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
   },
   "options_ui": {
     "page": "src/viewer/options.html",
@@ -22,7 +33,7 @@
     {
       "matches": ["http://*/*", "https://*/*", "file:///*"],
       "js": ["src/content/detect.js"],
-      "run_at": "document_idle"
+      "run_at": "document_start"
     }
   ],
   "web_accessible_resources": [
@@ -30,10 +41,13 @@
       "resources": [
         "vendor/katex/fonts/*",
         "vendor/katex/katex.min.css",
+        "vendor/fontawesome/*",
         "src/viewer/*",
-        "themes/*"
+        "themes/*",
+        "fonts/*"
       ],
-      "matches": ["http://*/*", "https://*/*", "file:///*"]
+      "matches": ["http://*/*", "https://*/*", "file:///*"],
+      "use_dynamic_url": true
     }
   ]
 }

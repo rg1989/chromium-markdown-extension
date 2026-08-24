@@ -1,0 +1,31 @@
+/* Rendered — Kanagawa */
+:host {
+  --bg: #1f1f28;
+  --fg: #dcd7ba;
+  --muted: #727169;
+  --accent: #7e9cd8;
+  --accent-fg: #1f1f28;
+  --border: #363646;
+  --card: #2a2a37;
+  --hover: #363646;
+  --header-bg: rgba(31, 31, 40, .85);
+  --pre-bg: #2a2a37;
+  --code-bg: #363646;
+  --inline-code: #7aa89f;
+  --highlight: #e6c38444;
+  --ok: #98bb6c;
+  --err: #ff5d62;
+  --shadow: 0 1px 3px rgba(0, 0, 0, .5);
+  --modal-bg: #2a2a37;
+
+  --hl-text: #dcd7ba;
+  --hl-comment: #727169;
+  --hl-keyword: #957fb8;
+  --hl-string: #98bb6c;
+  --hl-number: #d27e99;
+  --hl-title: #7e9cd8;
+  --hl-type: #7aa89f;
+  --hl-attr: #e6c384;
+  --hl-tag: #ff5d62;
+  --hl-meta: #727169;
+}
